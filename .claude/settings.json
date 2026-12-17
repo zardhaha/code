@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "itsinseong": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/itsinseong/value-for-fable"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "value-for-fable@itsinseong": true
+  }
+}
